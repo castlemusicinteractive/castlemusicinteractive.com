@@ -1,0 +1,91 @@
+/* Castle Music Interactive. No web fonts, no scripts: the device's own fonts. */
+:root {
+  --ink: #0d0b10;
+  --panel: #17141c;
+  --line: #2c2733;
+  --cream: #f6ead2;
+  --soft: #c9bfae;
+  --orange: #ff5a1f;
+  --orange-deep: #d8430c;
+  --max: 68rem;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--ink);
+  color: var(--cream);
+  font: 1.0625rem/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--orange); text-underline-offset: 0.18em; }
+a:hover { color: #ff8a5c; }
+a:focus-visible, .button:focus-visible { outline: 3px solid var(--cream); outline-offset: 3px; border-radius: 4px; }
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 1.25rem; }
+.skip { position: absolute; left: -999rem; }
+.skip:focus { left: 1rem; top: 1rem; background: var(--cream); color: var(--ink); padding: 0.5rem 0.75rem; z-index: 5; }
+
+/* Top bar */
+.top { border-bottom: 1px solid var(--line); }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding-top: 0.9rem; padding-bottom: 0.9rem; }
+.brand { display: flex; align-items: center; gap: 0.6rem; color: var(--cream); text-decoration: none; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; font-size: 0.95rem; }
+.brand img { width: 2rem; height: 2rem; border-radius: 6px; }
+.top nav { display: flex; gap: 1.25rem; flex-wrap: wrap; }
+.top nav a { color: var(--soft); text-decoration: none; font-size: 0.98rem; padding: 0.35rem 0; }
+.top nav a:hover, .top nav a[aria-current="page"] { color: var(--cream); border-bottom: 2px solid var(--orange); }
+
+/* Home */
+.hero { text-align: center; padding-top: 3.5rem; padding-bottom: 3rem; }
+.hero img { width: min(22rem, 70vw); margin: 0 auto 1.75rem; }
+.hero h1 { font-size: clamp(1.7rem, 4.6vw, 2.7rem); line-height: 1.2; margin: 0 auto 1rem; max-width: 22ch; letter-spacing: -0.01em; }
+.hero p { color: var(--soft); max-width: 40rem; margin: 0 auto; font-size: 1.15rem; }
+
+section { padding: 3rem 0; border-top: 1px solid var(--line); }
+h2 { font-size: clamp(1.4rem, 3.2vw, 1.9rem); line-height: 1.25; margin: 0 0 1rem; }
+h2 .tag, .tag { display: block; color: var(--orange); font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 700; margin-bottom: 0.4rem; }
+h3 { font-size: 1.15rem; margin: 1.75rem 0 0.4rem; }
+p { margin: 0 0 1rem; }
+.lead { color: var(--soft); max-width: 44rem; }
+
+.game { display: grid; gap: 2rem; align-items: center; }
+.game picture img { border-radius: 14px; border: 1px solid var(--line); }
+@media (min-width: 52rem) { .game { grid-template-columns: 1.1fr 1fr; } }
+
+.three { display: grid; gap: 1rem; margin: 1.5rem 0 0; padding: 0; list-style: none; }
+@media (min-width: 46rem) { .three { grid-template-columns: repeat(3, 1fr); } }
+.three li { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 1.25rem; }
+.three strong { display: block; margin-bottom: 0.35rem; font-size: 1.08rem; }
+.three span { color: var(--soft); font-size: 0.98rem; }
+
+.button {
+  display: inline-block; background: var(--orange); color: #1a0b04; font-weight: 700; text-decoration: none;
+  padding: 0.75rem 1.25rem; border-radius: 999px; margin-top: 0.5rem;
+}
+.button:hover { background: #ff8a5c; color: #1a0b04; }
+.button.quiet { background: transparent; color: var(--cream); border: 1px solid var(--soft); }
+.button.quiet:hover { border-color: var(--cream); background: var(--panel); color: var(--cream); }
+
+.contact { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 1.5rem; max-width: 44rem; }
+.contact a.mail { font-size: 1.15rem; font-weight: 700; overflow-wrap: anywhere; }
+
+/* Text pages */
+.page { padding: 2.5rem 0 3.5rem; }
+.page .wrap { max-width: 46rem; }
+.page h1 { font-size: clamp(1.8rem, 5vw, 2.5rem); line-height: 1.2; margin: 0 0 0.5rem; }
+.page .dated { color: var(--soft); margin-bottom: 2rem; }
+.page h2 { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.page ul { padding-left: 1.2rem; margin: 0 0 1rem; }
+.page li { margin-bottom: 0.5rem; }
+.short { background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--orange); border-radius: 10px; padding: 1.25rem 1.25rem 0.5rem; margin: 1.5rem 0; }
+.short h2 { margin: 0 0 0.75rem; padding: 0; border: 0; font-size: 1.2rem; }
+dl.faq dt { font-weight: 700; margin-top: 1.5rem; font-size: 1.08rem; }
+dl.faq dd { margin: 0.35rem 0 0; color: var(--soft); }
+
+/* Footer */
+footer { border-top: 1px solid var(--line); padding: 2rem 0 2.5rem; color: var(--soft); font-size: 0.95rem; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; justify-content: space-between; }
+footer nav { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; }
+footer a { color: var(--soft); }
+footer a:hover { color: var(--cream); }
+
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
