@@ -150,6 +150,24 @@ h2 { font-size: clamp(2.1rem, 4.8vw, 3.6rem); line-height: 1.06; letter-spacing:
   border: 1px solid var(--line); border-radius: var(--r-md); box-shadow: inset 0 1px 0 rgba(255, 240, 220, 0.06);
 }
 
+/* Who it's for: a card for teachers, parents and students */
+.aud { list-style: none; margin: 0 0 clamp(2.5rem, 5vw, 3.5rem); padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+.aud li { position: relative; overflow: hidden; isolation: isolate; display: flex; flex-direction: column; align-items: flex-start; padding: 1.9rem 1.9rem 1.75rem; }
+.aud li::before { content: ""; position: absolute; left: 1.9rem; right: 1.9rem; top: 0; height: 1px; background: linear-gradient(90deg, transparent, rgb(var(--a) / 0.8), transparent); }
+.aud li::after { content: ""; position: absolute; z-index: -1; left: -6rem; top: -8rem; width: 18rem; height: 18rem; border-radius: 50%; background: radial-gradient(closest-side, rgb(var(--a) / 0.16), transparent); }
+.aud .icon { background: linear-gradient(180deg, rgb(var(--a) / 0.22), rgb(var(--a) / 0.06)); border-color: rgb(var(--a) / 0.4); }
+.aud .icon svg { stroke: var(--a-ink); }
+.role { display: block; margin: 1.3rem 0 0.35rem; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--a-ink); }
+.aud h3 { font-size: 1.4rem; letter-spacing: -0.022em; margin-bottom: 0.6rem; }
+.aud p { color: var(--muted); margin: 0 0 1.4rem; }
+.more { margin-top: auto; display: inline-flex; align-items: center; gap: 0.45rem; color: var(--text); font-weight: 600; font-size: 0.95rem; text-decoration: none; }
+.more .arrow { width: 1rem; height: 1rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; transition: transform 0.25s var(--ease); }
+.more:hover .arrow { transform: translateX(3px); }
+.a-green { --a: 51 184 102; --a-ink: #9ee6b8; }
+.a-amber { --a: 244 179 34; --a-ink: #ffd77a; }
+.a-orange { --a: 255 90 31; --a-ink: #ffb48a; }
+@media (max-width: 56rem) { .aud { grid-template-columns: 1fr; } }
+
 /* Our work: one large panel for each */
 .show {
   position: relative; overflow: hidden; isolation: isolate; margin-bottom: 1.5rem;
@@ -309,9 +327,13 @@ h2 { font-size: clamp(2.1rem, 4.8vw, 3.6rem); line-height: 1.06; letter-spacing:
 }
 .short::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 2px; background: linear-gradient(90deg, rgb(var(--orange)), rgb(var(--gold)), transparent); }
 .page .short h2 { margin: 0 0 1rem; padding: 0; border: 0; font-size: 1.3rem; }
+.jump { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: -1.5rem 0 2.5rem; }
+.page .jump a { padding: 0.4rem 0.95rem; border-radius: 999px; border: 1px solid var(--line-2); background: rgba(255, 240, 220, 0.04); color: var(--text); text-decoration: none; font-size: 0.93rem; font-weight: 600; }
+.page .jump a:hover { color: var(--text); border-color: rgba(255, 240, 220, 0.32); background: rgba(255, 240, 220, 0.08); }
 dl.faq { margin: 0; border-bottom: 1px solid var(--line); }
 dl.faq dt { margin: 0; padding-top: 1.6rem; border-top: 1px solid var(--line); font-weight: 650; font-size: 1.15rem; letter-spacing: -0.015em; color: var(--text); }
 dl.faq dd { margin: 0.5rem 0 0; padding-bottom: 1.6rem; color: var(--muted); }
+.page dl.faq + h2 { border-top: 0; padding-top: 0.5rem; margin-top: 4rem; }
 @media (max-width: 34rem) { .short { padding: 1.5rem 1.25rem 0.75rem; } }
 
 /* Footer */
