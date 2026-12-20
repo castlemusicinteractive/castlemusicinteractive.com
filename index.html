@@ -3,84 +3,170 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Castle Music Interactive: games that teach real music</title>
-<meta name="description" content="Castle Music Interactive is an independent game studio. Our first game, Key Crashers: Piano Game, turns piano practice into a band adventure.">
+<title>Castle Music Interactive: games and apps for learning real music</title>
+<meta name="description" content="Castle Music Interactive is an independent studio that makes games and apps for music students and their teachers: Key Crashers: Piano Game, which turns piano practice into a band adventure, and JamPlan, lesson plans for music teachers.">
 <meta name="author" content="Castle Music Interactive">
-<meta name="theme-color" content="#0d0b10">
+<meta name="theme-color" content="#0a0807">
+<meta name="color-scheme" content="dark">
 <link rel="canonical" href="https://castlemusicinteractive.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Castle Music Interactive">
 <meta property="og:title" content="Castle Music Interactive">
-<meta property="og:description" content="An independent game studio. Our first game, Key Crashers: Piano Game, turns piano practice into a band adventure.">
+<meta property="og:description" content="Games and apps for learning real music: Key Crashers: Piano Game for students, and JamPlan for their teachers.">
 <meta property="og:url" content="https://castlemusicinteractive.com/">
 <meta property="og:image" content="https://castlemusicinteractive.com/img/share.jpg">
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" as="image" href="img/logo.webp" fetchpriority="high">
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the page</a>
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="index.html"><img src="favicon.png" alt="" width="32" height="32">Castle Music Interactive</a>
-    <nav aria-label="Site">
-      <a href="index.html#game">Our game</a>
-      <a href="https://getjamplan.com/">JamPlan</a>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="index.html"><img src="img/mark.webp" alt="" width="323" height="240"><span>Castle Music Interactive</span></a>
+    <nav class="nav-links" aria-label="Site">
+      <a href="index.html#game">Key Crashers</a>
+      <a href="index.html#jamplan">JamPlan</a>
       <a href="support.html">Support</a>
       <a href="privacy.html">Privacy</a>
-      <a href="index.html#contact">Contact</a>
     </nav>
+    <a class="btn btn-sm btn-ghost" href="index.html#contact">Contact</a>
   </div>
 </header>
 
 <main id="main">
-  <div class="wrap hero">
-    <img src="img/logo.webp" alt="Castle Music Interactive" width="720" height="661">
-    <h1>Games that teach real music.</h1>
-    <p>Castle Music Interactive is an independent game studio. We make games where getting better at a real instrument is how you win.</p>
-  </div>
-
-  <section id="about">
-    <div class="wrap">
-      <h2><span class="tag">Who we are</span>A small studio with one big idea</h2>
-      <p class="lead">Practice works best when it does not feel like practice. So we build video games around real instruments: the player is having an adventure, and the skill they pick up along the way is real and stays with them after the game is closed.</p>
-      <ul class="three">
-        <li><strong>Real skill first</strong><span>Progress in our games comes from playing better. It cannot be bought or skipped.</span></li>
-        <li><strong>Kind to beginners</strong><span>A mistake costs a star, never the song. A student always finishes what they start.</span></li>
-        <li><strong>Safe for families</strong><span>No ads, no accounts, no tracking. See our <a href="privacy.html">privacy policy</a>.</span></li>
-      </ul>
-    </div>
-  </section>
-
-  <section id="game">
-    <div class="wrap game">
-      <picture>
-        <img src="img/key-crashers.webp" alt="The Key Crashers title screen: a band on a festival stage under colored lights, with the words Your piano. Your band. Your stage." width="960" height="540" loading="lazy">
-      </picture>
-      <div>
-        <h2><span class="tag">Our game</span>Key Crashers: Piano Game</h2>
-        <p>A piano-learning game for students and children. Plug in a MIDI keyboard, or let the game listen to a real piano, and play along with your own band. Start as a complete beginner in a run-down garage and work your way up to the biggest stage in the game.</p>
-        <p class="lead">Coming to the Mac App Store, the iPad App Store and Steam.</p>
-        <a class="button" href="https://keycrashers.com/">Visit keycrashers.com</a>
+  <section class="hero" id="top">
+    <div class="hero-bg" aria-hidden="true"><span class="beam beam-l"></span><span class="beam beam-r"></span></div>
+    <div class="wrap hero-copy">
+      <img class="hero-logo" src="img/logo.webp" alt="Castle Music Interactive" width="720" height="729" fetchpriority="high">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>An independent studio for music learning</p>
+      <h1>Games and apps for<br> <span class="grad">learning real music.</span></h1>
+      <p class="lede">Castle Music Interactive makes games for music students and apps for their teachers. In everything we make, getting better at a real instrument is the point.</p>
+      <div class="cta">
+        <a class="btn btn-orange btn-glow" href="#work">See our work <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost" href="#contact">Get in touch</a>
       </div>
     </div>
   </section>
 
-  <section id="contact">
+  <section class="section" id="work">
     <div class="wrap">
-      <h2><span class="tag">Contact</span>Get in touch</h2>
-      <div class="contact">
-        <p>Questions about the game, help with a problem, press and business: one address reaches us.</p>
-        <p><a class="mail" href="mailto:support@castlemusicinteractive.com">support@castlemusicinteractive.com</a></p>
-        <p><a class="button quiet" href="support.html">Support and common questions</a></p>
+      <div class="sec-head reveal">
+        <p class="tag">Our work</p>
+        <h2>For students, and for their teachers</h2>
+        <p class="lead">A game that turns piano practice into a band adventure, and an app that has the next lesson ready when the student walks in.</p>
+      </div>
+
+      <article class="show kc reveal" id="game">
+        <div class="kc-banner">
+          <img src="img/kc-stage.webp" alt="A band playing on a festival stage under colored lights, in front of a big crowd." width="1600" height="900" loading="lazy">
+          <div class="kc-title">
+            <img src="img/kc-logo.webp" alt="Key Crashers" width="1400" height="190" loading="lazy">
+            <p>Your piano. Your band. Your stage.</p>
+          </div>
+        </div>
+        <div class="show-body">
+          <div class="show-copy">
+            <p class="kicker">Our first game</p>
+            <h3>Key Crashers: Piano Game</h3>
+            <p>A piano-learning game for students and children. Plug in a MIDI keyboard, or let the game listen to a real piano, and play along with your own band. Start as a complete beginner in a run-down garage and work your way up to the biggest stage in the game.</p>
+            <ul class="points">
+              <li>A MIDI keyboard, or a real piano through the microphone</li>
+              <li>A teacher's panel with a report on each lesson</li>
+              <li>Free to try, with no ads and no accounts</li>
+            </ul>
+            <ul class="platforms" aria-label="Where it is coming">
+              <li><b>Mac App Store</b><small>Coming soon</small></li>
+              <li><b>iPad App Store</b><small>Coming soon</small></li>
+              <li><b>Steam</b><small>Coming soon</small></li>
+            </ul>
+            <a class="btn btn-orange" href="https://keycrashers.com/">Visit keycrashers.com <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+          <div class="gallery">
+            <figure><img src="img/kc-learn.webp" alt="A lesson in Key Crashers: a hand on the keyboard shows which finger plays each key." width="720" height="405" loading="lazy"><figcaption>Learn the keys</figcaption></figure>
+            <figure><img src="img/kc-play.webp" alt="Playing a song: notes fall toward a full piano keyboard while the band plays." width="720" height="540" loading="lazy"><figcaption>Play with your band</figcaption></figure>
+            <figure><img src="img/kc-wheel.webp" alt="The Wheel of Gain or Pain, landing on Confetti." width="720" height="540" loading="lazy"><figcaption>Spin the wheel</figcaption></figure>
+            <figure><img src="img/kc-stage-band.webp" alt="A band of three on a club stage, with the notes to play above them." width="720" height="405" loading="lazy"><figcaption>Take the stage</figcaption></figure>
+          </div>
+        </div>
+      </article>
+
+      <article class="show jp reveal" id="jamplan">
+        <div class="show-body">
+          <div class="show-copy">
+            <p class="kicker"><img class="jp-icon" src="jamplan/img/icon.webp" alt="" width="192" height="192" loading="lazy">For music teachers</p>
+            <h3>JamPlan</h3>
+            <p>Lesson plans, a practice wheel, a metronome and notes in one app, and a text to the parent when the lesson is done. The next lesson is ready when the student walks in.</p>
+            <ul class="points">
+              <li>Two years of weekly lessons in each track, in eight levels</li>
+              <li>JamPlan Home, a free app for families</li>
+              <li>On the web now. Coming to iPhone, iPad and Android.</li>
+            </ul>
+            <div class="cta">
+              <a class="btn btn-light" href="https://getjamplan.com/">Learn more at getjamplan.com <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <a class="btn btn-ghost" href="https://jamplan.castlemusicinteractive.com/?signin">Sign in</a>
+            </div>
+          </div>
+          <div class="jp-media">
+            <div class="jp-halo" aria-hidden="true"></div>
+            <figure class="phone"><img src="img/jamplan-wheel.webp" alt="JamPlan's practice wheel for a student, Sam, with slices of rewards, exercises and challenges." width="600" height="1299" loading="lazy"></figure>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="manifesto reveal">
+        <p class="tag">Who we are</p>
+        <h2>Practice works best when it <span class="grad">doesn't feel like practice.</span></h2>
+        <p class="lead">We are a small, independent studio. We build video games around real instruments, so the player is having an adventure and the skill they pick up along the way is real. And we build apps for music teachers, so every lesson is planned and every family knows what to practice.</p>
+      </div>
+      <ul class="trio">
+        <li class="glass reveal">
+          <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-6M12 20V9M19 20V4"/></svg></span>
+          <h3>Real skill first</h3>
+          <p>Progress in our games comes from playing better. It cannot be bought or skipped.</p>
+        </li>
+        <li class="glass reveal">
+          <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg></span>
+          <h3>Kind to beginners</h3>
+          <p>A mistake costs a star, never the song. A student always finishes what they start.</p>
+        </li>
+        <li class="glass reveal">
+          <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6z"/><path d="M8.8 12.2l2.2 2.2 4.2-4.6"/></svg></span>
+          <h3>Safe for families</h3>
+          <p>Our games have no ads, no accounts and no tracking, and families never make an account for JamPlan Home. See our <a href="privacy.html">privacy policy</a>.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section last" id="contact">
+    <div class="wrap">
+      <div class="final reveal">
+        <div class="final-glow" aria-hidden="true"></div>
+        <img class="final-mark" src="img/mark.webp" alt="" width="323" height="240" loading="lazy">
+        <p class="tag">Contact</p>
+        <h2>Get in touch</h2>
+        <p class="lead">Questions about Key Crashers or JamPlan, help with a problem, press and business: one address reaches us.</p>
+        <a class="mail" href="mailto:support@castlemusicinteractive.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 6h17v12h-17z"/><path d="M4 6.8l8 6 8-6"/></svg>support@castlemusicinteractive.com</a>
+        <div class="cta">
+          <a class="btn btn-ghost" href="support.html">Support and common questions</a>
+        </div>
       </div>
     </div>
   </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <span>&copy; 2026 Castle Music Interactive LLC. All rights reserved.</span>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <a class="logo" href="index.html"><img src="img/mark.webp" alt="" width="323" height="240" loading="lazy"><span>Castle Music Interactive</span></a>
+      <p>Games and apps for learning real music.</p>
+    </div>
     <nav aria-label="Footer">
       <a href="https://keycrashers.com/">Key Crashers</a>
       <a href="https://getjamplan.com/">JamPlan</a>
@@ -88,6 +174,7 @@
       <a href="privacy.html">Privacy policy</a>
       <a href="mailto:support@castlemusicinteractive.com">Contact</a>
     </nav>
+    <p class="copy">&copy; 2026 Castle Music Interactive LLC. All rights reserved.</p>
   </div>
 </footer>
 </body>

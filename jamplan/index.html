@@ -6,7 +6,8 @@
 <title>Sign in to JamPlan | Castle Music Interactive</title>
 <meta name="description" content="Sign in to JamPlan, the lesson plan app for music teachers by Castle Music Interactive. New to JamPlan? Learn more at getjamplan.com.">
 <meta name="author" content="Castle Music Interactive">
-<meta name="theme-color" content="#0d0b10">
+<meta name="theme-color" content="#0a0807">
+<meta name="color-scheme" content="dark">
 <link rel="canonical" href="https://castlemusicinteractive.com/jamplan/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Castle Music Interactive">
@@ -23,33 +24,39 @@
 <!-- JamPlan's door on the company site: the app itself is at JAMPLAN_WEB_URL's address, and its
      marketing page is at getjamplan.com (JAMPLAN_URL), both in site_config.json. -->
 <a class="skip" href="#main">Skip to the page</a>
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="../index.html"><img src="../favicon.png" alt="" width="32" height="32">Castle Music Interactive</a>
-    <nav aria-label="Site">
-      <a href="../index.html#game">Our game</a>
-      <a href="https://getjamplan.com/">JamPlan</a>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="../index.html"><img src="../img/mark.webp" alt="" width="323" height="240"><span>Castle Music Interactive</span></a>
+    <nav class="nav-links" aria-label="Site">
+      <a href="../index.html#game">Key Crashers</a>
+      <a href="../index.html#jamplan">JamPlan</a>
       <a href="../support.html">Support</a>
       <a href="../privacy.html">Privacy</a>
-      <a href="../index.html#contact">Contact</a>
     </nav>
+    <a class="btn btn-sm btn-ghost" href="../index.html#contact">Contact</a>
   </div>
 </header>
 
-<main id="main" class="jp-door">
+<main id="main" class="door">
   <div class="wrap">
-    <img class="jp-icon" src="img/icon.webp" alt="" width="96" height="96">
-    <h1>JamPlan</h1>
-    <p class="jp-lede">Lesson plans, a practice wheel, a metronome and notes for music teachers.</p>
-    <p><a class="button" href="https://jamplan.castlemusicinteractive.com/?signin">Sign in to JamPlan</a></p>
-    <p class="jp-small">Use the same account as the app on your phone or tablet.</p>
-    <p class="jp-new">New to JamPlan? <a href="https://getjamplan.com/">Learn more at getjamplan.com</a></p>
+    <div class="door-panel">
+      <div class="door-glow" aria-hidden="true"></div>
+      <img class="door-icon" src="img/icon.webp" alt="" width="192" height="192">
+      <h1>JamPlan</h1>
+      <p class="door-lede">Lesson plans, a practice wheel, a metronome and notes for music teachers.</p>
+      <p><a class="btn btn-light btn-glow" href="https://jamplan.castlemusicinteractive.com/?signin">Sign in to JamPlan <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+      <p class="door-small">Use the same account as the app on your phone or tablet.</p>
+      <p class="door-new">New to JamPlan? <a href="https://getjamplan.com/">Learn more at getjamplan.com</a></p>
+    </div>
   </div>
 </main>
 
-<footer>
-  <div class="wrap">
-    <span>&copy; 2026 Castle Music Interactive LLC. All rights reserved.</span>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <a class="logo" href="../index.html"><img src="../img/mark.webp" alt="" width="323" height="240" loading="lazy"><span>Castle Music Interactive</span></a>
+      <p>Games and apps for learning real music.</p>
+    </div>
     <nav aria-label="Footer">
       <a href="https://keycrashers.com/">Key Crashers</a>
       <a href="https://getjamplan.com/">JamPlan</a>
@@ -57,6 +64,7 @@
       <a href="../privacy.html">Privacy policy</a>
       <a href="mailto:support@castlemusicinteractive.com">Contact</a>
     </nav>
+    <p class="copy">&copy; 2026 Castle Music Interactive LLC. All rights reserved.</p>
   </div>
 </footer>
 </body>
