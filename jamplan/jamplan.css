@@ -20,6 +20,7 @@
 .door h1 { font-size: clamp(2.6rem, 7vw, 3.6rem); line-height: 1.04; font-weight: 800; letter-spacing: -0.037em; margin: 0 0 0.85rem; }
 .door-lede { color: var(--muted); font-size: 1.15rem; line-height: 1.55; max-width: 31rem; margin: 0 auto 1.35rem; }
 .door-status { color: var(--text); font-weight: 600; font-size: 1rem; max-width: 30rem; margin: 0 auto 2rem; }
+.door .btn { max-width: 100%; white-space: normal; height: auto; min-height: 3.25rem; padding: 0.7rem 1.4rem; }
 .door .btn-glow::before { background: conic-gradient(from 210deg, #33b866, #f4b322, #ef5350, #8b6cf6, #33b866); }
 .door-small { color: var(--muted); font-size: 1rem; max-width: 31rem; margin: 1.25rem auto 0; }
 .door-in { color: var(--muted); font-size: 0.94rem; margin: 2.25rem 0 0; padding-top: 1.5rem; border-top: 1px solid var(--line); }
